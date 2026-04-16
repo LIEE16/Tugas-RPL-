@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clash Royale - Beranda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-dark: #0d1333;
+      --blue: #1c2b5a;
+      --yellow: #ffc107;
+      --white: #f5f5f5;
+      --glass: rgba(255, 255, 255, 0.1);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--blue-dark);
+      /* background-image: url('https://supercell.com/images/c96611b5b4ccd331e2b4dcb797811894/hero_bg_clashroyale.612fcf42.webp'); */
+      color: var(--white);
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .navbar h1 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 2em;
+      color: var(--yellow);
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: var(--yellow);
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: url('https://supercell.com/images/c96611b5b4ccd331e2b4dcb797811894/hero_bg_clashroyale.612fcf42.webp') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero img{
+      z-index: 2;
+      width: 50%;
+      padding-bottom: 90px;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero h2,
+    .hero p,
+    .hero a {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h2 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 5em;
+      color: var(--yellow);
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.3em;
+      margin: 15px 0;
+    }
+
+    .hero a {
+      display: inline-block;
+      background-color: var(--yellow);
+      color: #000;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .hero a:hover {
+      transform: scale(1.1);
+    }
+
+    /* Section */
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 3em;
+      color: var(--yellow);
+      margin-bottom: 30px;
+    }
+
+    /* Card Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: var(--glass);
+      border: 2px solid var(--yellow);
+      border-radius: 10px;
+      padding: 20px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: var(--white);
+      margin: 10px 0 5px;
+    }
+
+    .card p {
+      font-size: 0.9em;
+    }
+
+    /* Footer */
+    .footer {
+      background: #0488c5;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>Clash Royale</h1>
+    <ul>
+      <li><a href="https://supercell.com/en/games/clashroyale/">Beranda</a></li>
+      <li><a href="https://supercell.com/en/careers/">Karir</a></li>
+      <li><a href="https://supercell.com/en/support/">Dukungan</a></li>
+      <li><a href="https://supercell.com/en/about-us/">Tentang</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="https://supercell.com/images/53c91cc7ddf17d5b6fa13cae4762af1b/main_logo_clashroyale.5e3fbb70__1_.webp">
+    <h2>Selamat Datang di   Clash Royale</h2>
+    <p>Bertarunglah dengan strategi terbaik dan kuasai arena!</p>
+    <a href="https://supercell.com/en/games/clashroyale/">Main Sekarang</a>
+  </section>
+
+  <!-- Kartu Andalan -->
+  <section class="section">
+    <h2>Kartu Andalan</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="1.jpeg" alt="Mega Knight">
+        <h3>Mega Knight</h3>
+        <p>Tank dengan serangan lompat dahsyat. Biaya: 7 Elixir.</p>
+      </div>
+      <div class="card">
+        <img src="2.jpeg" alt="Sparky">
+        <h3>Sparky</h3>
+        <p>Senjata penghancur tank dengan serangan super kuat.</p>
+      </div>
+      <div class="card">
+        <img src="3.jpeg" alt="The Log">
+        <h3>The Log</h3>
+        <p>Mantra murah untuk membersihkan pasukan kecil.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 clash Royale</p>
+  </footer>
+
+</body>
+</html>
